@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="order.OrderHistoryTests">
+        <methods>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="testViewOrderHistoryAndDetails"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- order.OrderHistoryTests -->
+      <class name="order.OrderCompletionTests">
+        <methods>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="testPlaceOrderAndVerifyConfirmation"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- order.OrderCompletionTests -->
+      <class name="Testcases.Product">
+        <methods>
+          <include name="updateQuantityAndRemoveProductFromCart"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="checkout"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Testcases.Product -->
+      <class name="Testcases.UserIdentity">
+        <methods>
+          <include name="InvalidLogin"/>
+          <include name="closeReport"/>
+          <include name="Registration"/>
+          <include name="setupReport"/>
+          <include name="forgottenPassword"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Testcases.UserIdentity -->
+      <class name="user.UserSessionTests">
+        <methods>
+          <include name="testLogoutFunctionality"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- user.UserSessionTests -->
+      <class name="user.LoginTests">
+        <methods>
+          <include name="testLoginInvalidCredentials"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- user.LoginTests -->
+      <class name="checkout.CheckoutTests">
+        <methods>
+          <include name="closeReport"/>
+          <include name="testGuestCheckoutBillingShipping"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- checkout.CheckoutTests -->
+      <class name="Testcases.OrderHistory">
+        <methods>
+          <include name="verifyOrderHistory"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Testcases.OrderHistory -->
+      <class name="Testcases.EndToEnd">
+        <methods>
+          <include name="endToEndTest"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Testcases.EndToEnd -->
+      <class name="search.SortAndViewTests">
+        <methods>
+          <include name="testSortByPriceLowToHigh"/>
+          <include name="testViewProductDetails"/>
+          <include name="testSortByNameAZ"/>
+          <include name="setup"/>
+          <include name="closeReport"/>
+          <include name="tearDown"/>
+          <include name="setupReport"/>
+          <include name="testProductImageGallery"/>
+          <include name="testSortByRating"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- search.SortAndViewTests -->
+      <class name="user.RegistrationTests">
+        <methods>
+          <include name="testValidUserRegistration"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- user.RegistrationTests -->
+      <class name="cart.CartUpdateTests">
+        <methods>
+          <include name="testUpdateCartQuantity"/>
+          <include name="testRemoveProductFromCart"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="testInvalidQuantity"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- cart.CartUpdateTests -->
+      <class name="order.OrderReturnTests">
+        <methods>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="testRequestAndVerifyProductReturn"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- order.OrderReturnTests -->
+      <class name="login.LoginTests">
+        <methods>
+          <include name="testInvalidLogin"/>
+          <include name="testValidLogin"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- login.LoginTests -->
+      <class name="cart.CartValidationTests">
+        <methods>
+          <include name="testCartSummaryDetails"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- cart.CartValidationTests -->
+      <class name="user.ProfileTests">
+        <methods>
+          <include name="testEditProfileDetails"/>
+          <include name="testForgotPasswordResetEmail"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="testPasswordChangeFlow"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- user.ProfileTests -->
+      <class name="search.FilterTests">
+        <methods>
+          <include name="testFilterWithNoMatchingPrice"/>
+          <include name="tearDown"/>
+          <include name="testFilterByPriceRange"/>
+          <include name="setup"/>
+          <include name="testFilterByCategory"/>
+          <include name="closeReport"/>
+          <include name="setupReport"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- search.FilterTests -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
